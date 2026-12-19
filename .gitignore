@@ -1,0 +1,4 @@
+build/
+*.pro.user*
+.qtc_clangd/
+.DS_Store
